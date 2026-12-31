@@ -1,41 +1,68 @@
-<!-- 1. GitHub usernameを変更 -->
-<div align="right">
-  <img src="https://komarev.com/ghpvc/?username=sho-chan-081" />
-</div>
+<p align="center">
+  <img src="assets/profile.svg" alt="sho-chan-081 — SRE / Platform Engineering" width="100%" />
+</p>
 
-<!-- 2. プロフィールや連絡先を変更 -->
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Hi there
+## About Me
 
-<br>
+I work in **SRE and Platform Engineering**. I like tracing failures through the stack, from a Kubernetes Pod down to the Linux kernel, and turning repetitive operations into tools other engineers can use.
 
-<!-- 3. 好きな技術スタックに変更 -->
-<!-- ライトモート：theme=light, ダークモート：theme=dark -->
-<!-- アイコンの選択肢一覧：https://arc.net/l/quote/zizyykfh -->
-## 🌱 Skills
-<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=go,docker,terraform,aws,kubernetes,linux" />
-<br>
+## Areas of Interest
 
+<table>
+  <tbody>
+    <tr><td><strong>☸️ Kubernetes</strong></td><td>Cluster architecture, networking and storage</td></tr>
+    <tr><td><strong>🏗️ Platform Engineering</strong></td><td>Developer experience and self-service infrastructure</td></tr>
+    <tr><td><strong>📊 Observability</strong></td><td>Metrics, logs, traces and service level objectives</td></tr>
+    <tr><td><strong>🛟 Reliability</strong></td><td>Failure analysis and disaster recovery</td></tr>
+    <tr><td><strong>🐧 Systems</strong></td><td>Linux internals and operating systems</td></tr>
+  </tbody>
+</table>
 
-<!-- 4. GitHub usernameを変更, 2箇所 -->
-<!-- ライトモート：theme=light, ダークモート：theme=vue-dark  -->
-## 🏃‍♀️ Activities
-<div align="left"> 
-  <img alt="github stats" height="270px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sho-chan-081&theme=vue-dark&layout=compact" />
-</div>
+## Currently Exploring
 
+```yaml
+learning:
+  - Kubernetes internals
+  - Distributed storage
+  - Linux networking
 
-<!--
-This repository is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+building:
+  - A private cloud at home
+```
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
+<table>
+  <tbody>
+    <tr>
+      <td><strong>Cloud &amp; Infrastructure</strong></td>
+      <td><img src="assets/icons/amazonwebservices.svg" width="30" height="30" alt="" /> <img src="assets/icons/terraform.svg" width="30" height="30" alt="" /></td>
+      <td>AWS, Terraform</td>
+    </tr>
+    <tr>
+      <td><strong>Containers &amp; Orchestration</strong></td>
+      <td><img src="assets/icons/kubernetes.svg" width="30" height="30" alt="" /> <img src="assets/icons/docker.svg" width="30" height="30" alt="" /> <img src="assets/icons/helm.svg" width="30" height="30" alt="" /></td>
+      <td>Kubernetes, Docker, Helm</td>
+    </tr>
+    <tr>
+      <td><strong>GitOps &amp; CI/CD</strong></td>
+      <td><img src="assets/icons/argocd.svg" width="30" height="30" alt="" /> <img src="assets/icons/githubactions.svg" width="30" height="30" alt="" /></td>
+      <td>Argo CD, GitHub Actions</td>
+    </tr>
+    <tr>
+      <td><strong>Observability</strong></td>
+      <td><img src="assets/icons/prometheus.svg" width="30" height="30" alt="" /> <img src="assets/icons/grafana.svg" width="30" height="30" alt="" /></td>
+      <td>Prometheus, Grafana</td>
+    </tr>
+    <tr>
+      <td><strong>Languages</strong></td>
+      <td><img src="assets/icons/go.svg" width="30" height="30" alt="" /> <img src="assets/icons/python.svg" width="30" height="30" alt="" /> <img src="assets/icons/bash.svg" width="30" height="30" alt="" /></td>
+      <td>Go, Python, Bash</td>
+    </tr>
+    <tr>
+      <td><strong>Development Environment</strong></td>
+      <td><img src="assets/icons/neovim.svg" width="30" height="30" alt="" /> <img src="assets/icons/mise.svg" width="30" height="30" alt="" /> <img src="assets/icons/linux.svg" width="30" height="30" alt="" /></td>
+      <td>Neovim, mise, Linux</td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">sho-chan-081 — SRE and Platform Engineering</title>
+  <desc id="description">A deep navy banner with the profile name and engineering focus on the left, and a three-tier isometric server cluster connected by mint and blue network lines on the right.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b35"/>
+      <stop offset="1" stop-color="#11162d"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#23385a"/>
+      <stop offset="1" stop-color="#1a2947"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2b4a"/>
+      <stop offset="1" stop-color="#141e38"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#35537b"/>
+      <stop offset="1" stop-color="#253859"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="22" fill="url(#background)"/>
+  <path d="M30 29h1140a14 14 0 0 1 14 14v274a14 14 0 0 1-14 14H30a14 14 0 0 1-14-14V43a14 14 0 0 1 14-14Z" fill="none" stroke="#293958" stroke-width="1.5"/>
+  <path d="M54 65v230" stroke="#65e0c2" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="54" cy="65" r="5" fill="#65e0c2"/>
+
+  <text x="82" y="176" fill="#f0f5ff" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="82" font-weight="720" letter-spacing="-1.8">sho-chan-081</text>
+  <text x="84" y="237" fill="#65e0c2" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="700" letter-spacing="1">SRE / Platform Engineering</text>
+  <!-- Quiet topology lines sit behind the server stack. -->
+  <g fill="none" stroke-linecap="round" stroke-width="2">
+    <path d="M694 116h92l34 20h60" stroke="#65e0c2" opacity=".7"/>
+    <path d="M694 180h115l27-16h51" stroke="#69aefb" opacity=".68"/>
+    <path d="M694 245h83l40-23h70" stroke="#65e0c2" opacity=".7"/>
+    <path d="M1046 136h42v-27h34M1046 202h55v30h22M1046 266h47v-34h30" stroke="#69aefb" opacity=".55"/>
+  </g>
+  <g fill="#65e0c2" filter="url(#soft-glow)">
+    <circle cx="694" cy="116" r="4"/><circle cx="694" cy="180" r="4"/><circle cx="694" cy="245" r="4"/>
+    <circle cx="1122" cy="109" r="4"/><circle cx="1123" cy="232" r="4"/>
+  </g>
+  <g fill="#69aefb"><circle cx="1123" cy="232" r="2.2"/><circle cx="887" cy="164" r="3"/></g>
+
+  <!-- Three isometric server nodes. Each face is drawn separately for depth. -->
+  <g stroke-linejoin="round" stroke-width="1.5">
+    <g>
+      <path d="M875 220 969 176l91 44-94 45Z" fill="url(#top)" stroke="#48648a"/>
+      <path d="M875 220v48l91 47v-48Z" fill="url(#front)" stroke="#344a6a"/>
+      <path d="M966 267v48l94-46v-49Z" fill="url(#side)" stroke="#2d3d5c"/>
+      <path d="m895 224 73-34 69 34-72 35Z" fill="#172744" stroke="#456086"/>
+      <path d="M896 231v24l70 36v-24Z" fill="#1b2d4c" stroke="#385171"/>
+      <path d="M966 267v24l71-35v-25Z" fill="#15223d" stroke="#304566"/>
+      <circle cx="916" cy="244" r="4" fill="#65e0c2" stroke="none"/>
+      <path d="m930 249 27 14" stroke="#547096"/>
+      <path d="m992 240 31-15" stroke="#69aefb" stroke-width="3"/>
+    </g>
+    <g>
+      <path d="M875 156 969 112l91 44-94 45Z" fill="url(#top)" stroke="#48648a"/>
+      <path d="M875 156v48l91 47v-48Z" fill="url(#front)" stroke="#344a6a"/>
+      <path d="M966 203v48l94-46v-49Z" fill="url(#side)" stroke="#2d3d5c"/>
+      <path d="m895 160 73-34 69 34-72 35Z" fill="#172744" stroke="#456086"/>
+      <path d="M896 167v24l70 36v-24Z" fill="#1b2d4c" stroke="#385171"/>
+      <path d="M966 203v24l71-35v-25Z" fill="#15223d" stroke="#304566"/>
+      <circle cx="916" cy="180" r="4" fill="#69aefb" stroke="none"/>
+      <path d="m930 185 27 14" stroke="#547096"/>
+      <path d="m992 176 31-15" stroke="#65e0c2" stroke-width="3"/>
+    </g>
+    <g>
+      <path d="M875 92 969 48l91 44-94 45Z" fill="url(#top)" stroke="#48648a"/>
+      <path d="M875 92v48l91 47v-48Z" fill="url(#front)" stroke="#344a6a"/>
+      <path d="M966 139v48l94-46V92Z" fill="url(#side)" stroke="#2d3d5c"/>
+      <path d="m895 96 73-34 69 34-72 35Z" fill="#172744" stroke="#456086"/>
+      <path d="M896 103v24l70 36v-24Z" fill="#1b2d4c" stroke="#385171"/>
+      <path d="M966 139v24l71-35v-25Z" fill="#15223d" stroke="#304566"/>
+      <circle cx="916" cy="116" r="4" fill="#65e0c2" stroke="none"/>
+      <path d="m930 121 27 14" stroke="#547096"/>
+      <path d="m992 112 31-15" stroke="#69aefb" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
